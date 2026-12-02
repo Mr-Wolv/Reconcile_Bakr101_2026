@@ -11,6 +11,17 @@ receives settlement records from an external payment service provider. Its centr
 
 ---
 
+## Reviewer's 60-second path
+
+This README is a long-form record. If you only read one screen, read this one.
+
+| | |
+|---|---|
+| **What it is** | A portfolio prototype of a payment and settlement reconciliation backend — Java 25, Spring Boot, PostgreSQL, Flyway, Docker. |
+| **Inspect first** | The Flyway migrations (23 tables, 36 indexes, 10 triggers, 4 functions), the reconciliation engine, and `ReconciliationGoldenIT`. |
+| **Proof** | CI at `e497e3e`: 354 tests discovered, 353 passed, 1 skipped, 0 failed (150 unit, 204 integration). Locally on 30 November: 344 executed of 345 outcomes, with three host-specific harness failures documented in Status. |
+| **Limits** | Simulation only — no real payments, no PCI compliance, no production readiness. The rest of this file is the record behind that sentence. |
+
 ## ⚠️ What this is, and what it is not
 
 This is a **systems-engineering simulation of a fintech backend**, built as a portfolio project.
